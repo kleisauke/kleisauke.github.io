@@ -14,37 +14,37 @@ repositories:
     name: weserv/images
     description: Source code of wsrv.nl (formerly images.weserv.nl), to be used on your own server(s).
     language: C++
-    stargazers_count: 2.7k
-    forks_count: 233
+    stargazers_count: 2.8k
+    forks_count: 246
   - html_url: https://github.com/libvips/libvips
     name: libvips/libvips
     description: A fast image processing library with low memory needs.
     language: C
-    stargazers_count: 11.4k
-    forks_count: 767
+    stargazers_count: 11.6k
+    forks_count: 795
   - html_url: https://github.com/kleisauke/net-vips
     name: net-vips
     description: .NET binding for libvips.
     language: C#
-    stargazers_count: 503
+    stargazers_count: 524
     forks_count: 39
   - html_url: https://github.com/kleisauke/wasm-vips
     name: wasm-vips
     description: libvips for the browser and Node.js, compiled to WebAssembly with Emscripten.
     language: C++
-    stargazers_count: 867
+    stargazers_count: 885
     forks_count: 42
   - html_url: https://github.com/lovell/sharp
     name: lovell/sharp
     description: High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library.
     language: JavaScript
-    stargazers_count: 32.3k
+    stargazers_count: 32.6k
     forks_count: 1.4k
   - html_url: https://github.com/libvips/ruby-vips
     name: libvips/ruby-vips
     description: Ruby extension for the libvips image processing library.
     language: Ruby
-    stargazers_count: 903
+    stargazers_count: 904
     forks_count: 64
 
 social_media:
