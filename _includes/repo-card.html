@@ -18,14 +18,14 @@
       </span>
     {% endif %}
     {% if repository.stargazers_count %}
-      <a href="{{ repository.html_url }}/stargazers" class="d-inline-block muted-link mr-4">
+      <span class="d-inline-block text-gray mr-4">
         {% octicon star width:16 height:16 class:"mr-1" fill:"currentColor" aria-label:star %}{{ repository.stargazers_count }}
-      </a>
+      </span>
     {% endif %}
     {% if repository.forks_count %}
-      <a href="{{ repository.html_url }}/network/members" class="d-inline-block muted-link mr-4">
+      <span class="d-inline-block text-gray mr-4">
         {% octicon repo-forked width:16 height:16 class:"mr-1" fill:"currentColor" aria-label:forks %}{{ repository.forks_count }}
-      </a>
+      </span>
     {% endif %}
   </div>
 </div>
